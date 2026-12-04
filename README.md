@@ -1,5 +1,7 @@
 # Mac Terminal
 
+> **No longer maintained.** See [Nymbra](https://github.com/Davin-X/nymbra), a native macOS terminal.
+
 [![macOS build](https://github.com/Davin-X/mac-terminal/actions/workflows/macos.yml/badge.svg)](https://github.com/Davin-X/mac-terminal/actions/workflows/macos.yml)
 
 A fast, local-first terminal emulator for macOS. Mac Terminal combines a native
